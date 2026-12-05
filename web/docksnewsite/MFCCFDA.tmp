@@ -1,0 +1,158 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Swansea and Port Talbot Docks Website</title>
+<link href="styles/dockstyle.css" rel="stylesheet" type="text/css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+<div id="wrapper">
+  <header>
+    <h1>Swansea and Port Talbot Docks History </h1>
+    <nav>
+      <h2 id="menulink"><a href="#navlinks">Menu</a></h2>
+      <ul class="displayed" id="navlinks">
+         <li><a href="../index.htm">Home</a></li>
+        <li><a href="contents.html">Contents</a></li>
+        <li><a href="links.html">Links</a></li>
+        <li><a href="about_the_site.html">About the site</a></li>
+        <li><a href="contactus.html">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Swansea Docks Engineering Staff - more photos</h2>
+   
+ <br></br> 
+      <div id="hero"><img src="images/perseng/071gj2.jpg"></div>
+ <p align="justify">Boilermaker squad  - foreman Charlie Grey, Anon, Tony Harrison, Anon, chargehand Hopkin Hopkins, Des Burns, Wally Evans, John Ware and Roy Jefferies.</p> 
+<br></br>
+    <div id="hero"><img src="images/perseng/009turntable.jpg"></div>
+ <p align="justify">Left to right, Ron Payne, Glyn Morgan, Dennis Davies and Jeff Lye. (Photo: Frankie James). Overhauling the turntable on number 15 coal hoist.</p> 
+<br></br>
+     <div id="hero"><img src="images/perseng/012rosser.jpg">
+</div>
+<p align="justify">Con Rosser, Sid Greaves, Len Vaughan, Cliff Butt and Will Bevan. </p> 
+ <br></br>
+    <div id="hero"><img src="images/perseng/067charvey.jpg"></div>
+ <p align="justify">Foreman fitter Cliff Harvey outside the old Dockmaster's House which was his family home for many years. Prior to that it had been occupied by Chief Mechanical Foreman George Jones</p> 
+<br></br>  
+   <div id="hero"><img src="images/perseng/068elecstaff.jpg"></div>
+ <p align="justify">Electrical engineering staff at Swansea Docks - anon, Ray Smith, Mog Griffiths, Jock Doig, anon, anon, Sid Milligan, anon. </p> 
+<br></br>  
+   <div id="hero"><img src="images/perseng/075gj6.jpg"></div>
+ <p align="justify">Inspection team -  Anon, Jack Charlesworth, Phil Davies, George Morgan and John Pilot</p> 
+<br></br>  
+   <div id="hero"><img src="images/perseng/084gj15.jpg"></div>
+ <p align="justify">Blacksmith Dai Thomas (on the right)  assisted by Ronnie Payne.</p> 
+<br></br>  
+   <div id="hero"><img src="images/perseng/086gj17.jpg"></div>
+ <p align="justify"> Kings Dock coal hoist maintenance team   Seated L to R :- Bill Owen, Frank James, Tommy Lloyd and Will Thomas. Standing L to R :- Ron Toulcher, Jeff Lye, Glyn Morgan, Alan Davies, Ken McColl and Albert Grey.</p> 
+<br></br>  
+   <div id="hero"><img src="images/perseng/089gj20.jpg"></div>
+ <p align="justify">L to R  Wire rope examiner Gwyn Nicholls, assisted by Joe Banfield and Len Vaughan</p> 
+<br></br>  
+    <div id="hero"><img src="images/perseng/090gj21.jpg"></div>
+ <p align="justify">Ray Vaughan ( driver ) and Will Longman</p> 
+<br></br> 
+  <div id="hero"><img src="images/perseng/092gj23.jpg"></div>
+ <p align="justify">Stores personnel L. to R. Assist. Manager Alf Logan, Stores Manager Reg Stevens, Worthy Hall, Cliff Davies, Edgar ? and Billy Edmunds</p> 
+ <br></br> 
+ <div id="hero"><img src="images/perseng/043ferry.jpg"></div>
+ <p align="justify">Ferry Port team May 1990. Left to right :- Paul Smith, Alan Dicataldo, Viv Howells, Peter Lodwig, Phil Davies and Ron Robbins - first arrival of new service from Cork with very nervous giraffe from Fota wildlife park near Cork.</p> 
+<br></br> 
+<div id="hero"><img src="images/perseng/028brian.jpg"></div>
+ <p align="justify">Brian Davies (Mechanical supervisor) &amp; Ivor Lewis (Electrical Supervisor) switched off the water hydraulic pumps controlling the lock gates for the last time. A computerised oil hydraulic system has now been installed.</p> 
+<br></br> 
+     <div id="hero"><img src="images/perseng/003jack.jpg">
+</div>
+<p align="justify">Jeff Manning, Ivor Lewis, Viv Howells, Gerald Samson, Bill Lewis, Kevin Hughes,  Jack Taylor, Bill Tompkins, Glyn Morgan, Ben Spanner, John Pope and Graham Green.</p> 
+ <br>
+ </br>
+ <a href="engstaff.html">Back to Engineering Staff</a><br></br>
+ </main>
+  <aside>
+    <h3><a href="engretirements.html">Eng. Staff retirement presentations - pictures here</a></h3>
+    <a href="engretirements.html">
+    <figure><img src="images/persengrtires/020engretleader.jpg">
+    </figure>
+    </a> 
+   <p align="justify"><a href="persengsev.html">Severance presentations</a></p>
+   <a href="persengsev.html">
+   <figure><img src="images/persengsev/engsevleader.jpg">
+   </figure>
+   </a>
+   <p align="justify"><a href="engstaffplay.html"> Engineering staff at play</a></p>
+   <p><a href="engstaffplay.html">
+     <figure><img src="images/perseng/engplayleader.jpg">
+     </figure>
+    </a> </p>
+    <a href="xmas.html">
+   <p>Retired group Christmas lunches </p>
+   <figure><img src="images/xmas/01xmas1999.jpg">
+    </figure>
+    </a>
+   <p align="justify"><a href="eng4gen.html">The Smith family - Four generations on Swansea Docks</a></p>
+   <p><a href="eng4gen.html">
+     <figure><img src="images/perseng/066smithleader.jpg">
+     </figure>
+    </a></p>
+   <p align="justify"><a href="contribgeorge1.htm"> Chief Mechanical Foreman George Jones</a></p>
+   <p><a href="contribgeorge.html">
+     <figure>
+   <img src="images/perseng/078gj9.jpg">
+</figure> </a></p>
+   <br></br>  
+      <br></br>
+    </p>
+    <p>&nbsp; </p>
+    <p><figure><img src="images/perseng/073gj4.jpg">
+     </figure>
+ </p>
+   <p align="justify">Harry Dalling (Driver) and Ray Vaughan</p>
+  <br></br>
+<figure><img src="images/perseng/074gj5.jpg">
+     <p align="justify">Colin Dyer, John Ware, Hugh Bevan, Dennis Davies, Albert Wastell, Tony Harrison, John Doel and Ray Black  posing for picture in tub used to access and service quayside crane jibs</p> 
+    </figure>
+<figure><img src="images/perseng/087gj18.jpg">
+    </figure>
+    <p align="justify"> George Copham and Gareth Evans on steps of south dock hydraulic station.</p>
+  <br></br>     
+<figure><img src="images/perseng/088gj19.jpg">
+     <p align="justify">Dick Thompson engineers mobile crane driver, and fitter Frank Mayo</p> 
+    </figure>
+<figure><img src="images/perseng/093gj24.jpg">
+    </figure>
+    <p align="justify"> Ron Davies, chain examiner</br 
+  >
+    </p>
+    <figure><img src="images/perseng/094gj25.jpg">
+     <p align="justify">Frank Cotgais, Dennis Grant and Sid Greaves - lock gate maintenance</p> 
+    </figure>
+<figure><img src="images/perseng/095gj26.jpg">
+    </figure>
+    <p align="justify"> Ernie Tovey and Cyril Allen - lock gate maintenance. In the background the lock gate workshop a converted war time air raid shelter. </p>
+   <br></br>
+   <figure><img src="images/perseng/032alnorman.jpg">
+    </figure>
+    <p align="justify"> Alan Norman, Haydn Brock and John Evans.</p>
+  <br></br>   
+    <figure><img src="images/personnel/026jill.jpg">
+     <p align="justify">Glyn Morgan, Jill Holding &amp; Viv Howells.</p> 
+    </figure>
+<figure><img src="images/perseng/004dennis.jpg">
+    </figure>
+    <p align="justify"> Dennis Jones and Bill Lewis.</p>
+  <br></br>   
+ 
+ <br></br> 
+ </aside>
+  <footer>
+    <p>Please note – all articles and images on this website are copyright-protected and may not be used or reproduced without the express permission of the site's authors or their contributors.</p>
+  </footer>
+<script type="text/javascript" src="js/menu.js"></script> 
+</div>
+</body>
+</html>
